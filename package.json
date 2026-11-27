@@ -1,0 +1,20 @@
+{
+  "name": "utxo-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.23.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node tools/check.mjs",
+    "inspect": "node tools/read-fixture.mjs",
+    "feed": "node tools/feed.mjs"
+  },
+  "dependencies": {
+    "bitcoinjs-lib": "6.1.7",
+    "ecpair": "2.1.0",
+    "tiny-secp256k1": "2.2.3"
+  }
+}

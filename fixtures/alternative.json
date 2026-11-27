@@ -1,0 +1,167 @@
+{
+  "synthetic": true,
+  "schemaVersion": 1,
+  "entities": {
+    "policy": {
+      "threshold": 2,
+      "signers": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "dust": "546",
+      "minConfirmations": 2
+    },
+    "coins": [
+      {
+        "txid": "a1",
+        "vout": 0,
+        "value": "120000",
+        "owner": "C1",
+        "confirmations": 6
+      },
+      {
+        "txid": "b1",
+        "vout": 1,
+        "value": "90000",
+        "owner": "C1",
+        "confirmations": 3
+      },
+      {
+        "txid": "c1",
+        "vout": 0,
+        "value": "80000",
+        "owner": "C2",
+        "confirmations": 8
+      }
+    ],
+    "payments": [
+      {
+        "id": "P1",
+        "owner": "C1",
+        "amount": "100000",
+        "script": "00141111111111111111111111111111111111111111",
+        "feeCap": "5000"
+      },
+      {
+        "id": "P2",
+        "owner": "C1",
+        "amount": "95000",
+        "script": "00142222222222222222222222222222222222222222",
+        "feeCap": "6000"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "e001",
+      "sequence": 1,
+      "observedAt": "2026-11-27T00:00:01+00:00",
+      "type": "fee_quote",
+      "payload": {
+        "satPerVbyte": 2
+      }
+    },
+    {
+      "id": "e002",
+      "sequence": 2,
+      "observedAt": "2026-11-27T00:00:02+00:00",
+      "type": "prepare",
+      "payload": {
+        "payment": "P1"
+      }
+    },
+    {
+      "id": "e003",
+      "sequence": 3,
+      "observedAt": "2026-11-27T00:00:03+00:00",
+      "type": "approve",
+      "payload": {
+        "payment": "P1",
+        "signer": "K1",
+        "feeCap": "5000"
+      }
+    },
+    {
+      "id": "e004",
+      "sequence": 4,
+      "observedAt": "2026-11-27T00:00:04+00:00",
+      "type": "approve",
+      "payload": {
+        "payment": "P1",
+        "signer": "K2",
+        "feeCap": "5000"
+      }
+    },
+    {
+      "id": "e005",
+      "sequence": 5,
+      "observedAt": "2026-11-27T00:00:05+00:00",
+      "type": "broadcast_observation",
+      "payload": {
+        "payment": "P1",
+        "version": 1,
+        "status": "mempool"
+      }
+    },
+    {
+      "id": "e006",
+      "sequence": 6,
+      "observedAt": "2026-11-27T00:00:06+00:00",
+      "type": "prepare",
+      "payload": {
+        "payment": "P2"
+      }
+    },
+    {
+      "id": "e007",
+      "sequence": 7,
+      "observedAt": "2026-11-27T00:00:07+00:00",
+      "type": "fee_quote",
+      "payload": {
+        "satPerVbyte": 12
+      }
+    },
+    {
+      "id": "e008",
+      "sequence": 8,
+      "observedAt": "2026-11-27T00:00:08+00:00",
+      "type": "replace_request",
+      "payload": {
+        "payment": "P1",
+        "fee": "7000"
+      }
+    },
+    {
+      "id": "e009",
+      "sequence": 9,
+      "observedAt": "2026-11-27T00:00:09+00:00",
+      "type": "chain_spend",
+      "payload": {
+        "payment": "P1",
+        "version": 1,
+        "height": 102
+      }
+    },
+    {
+      "id": "e010",
+      "sequence": 10,
+      "observedAt": "2026-11-27T00:00:10+00:00",
+      "type": "block_disconnect",
+      "payload": {
+        "height": 102
+      }
+    },
+    {
+      "id": "e011",
+      "sequence": 11,
+      "observedAt": "2026-11-27T00:00:11+00:00",
+      "type": "chain_spend",
+      "payload": {
+        "payment": "P1",
+        "version": 2,
+        "height": 103
+      }
+    }
+  ]
+}

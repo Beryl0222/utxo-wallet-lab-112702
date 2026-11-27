@@ -1,0 +1,51 @@
+{
+  "synthetic": true,
+  "network": "regtest",
+  "coins": [
+    {
+      "txid": "f55ff16f66f43360266b95db6f8fec01d76031054306ae4a4b380598f6cfd114",
+      "vout": 0,
+      "value": "120000",
+      "owner": "C1",
+      "confirmations": 6,
+      "script": "0020494ff231332c4ca44e1aea82dbf39deb6627aea9f7d35d0aa19b62df92d69911"
+    },
+    {
+      "txid": "7dc96f776c8423e57a2785489a3f9c43fb6e756876d6ad9a9cac4aa4e72ec193",
+      "vout": 1,
+      "value": "90000",
+      "owner": "C1",
+      "confirmations": 3,
+      "script": "0020494ff231332c4ca44e1aea82dbf39deb6627aea9f7d35d0aa19b62df92d69911"
+    },
+    {
+      "txid": "d0f631ca1ddba8db3bcfcb9e057cdc98d0379f1bee00e75a545147a27dadd982",
+      "vout": 0,
+      "value": "80000",
+      "owner": "C2",
+      "confirmations": 8,
+      "script": "0020494ff231332c4ca44e1aea82dbf39deb6627aea9f7d35d0aa19b62df92d69911"
+    }
+  ],
+  "keys": [
+    {
+      "id": "K1",
+      "privateKeyHex": "668f1bcbc1f6304df17fe6d517ebde5fab398fe547130ecb409e749cc4bc2d27",
+      "publicKeyHex": "0289a2c68356205737ae48544a9117bdf29b0d1672259cd21184e6a8c3c64bb436"
+    },
+    {
+      "id": "K2",
+      "privateKeyHex": "04e9d4800473517d4ea5d51c3f5e174df358616d8e6ad85b8893b2b499e98b27",
+      "publicKeyHex": "02f09cc1d10bfab018b43668f0c48aa4b1704768b2b6daeb09ae860d03e4faa6f3"
+    },
+    {
+      "id": "K3",
+      "privateKeyHex": "631e791380ec491a27dbeb4cd4df6c8dc0fab701cfdaa05a78245463ef482093",
+      "publicKeyHex": "02aa2fb1596c8549af7e942c02f4c5d2bc3cf81dabe921a2a4963289e148b68069"
+    }
+  ],
+  "changeScript": "0020494ff231332c4ca44e1aea82dbf39deb6627aea9f7d35d0aa19b62df92d69911",
+  "witnessScript": "52210289a2c68356205737ae48544a9117bdf29b0d1672259cd21184e6a8c3c64bb4362102f09cc1d10bfab018b43668f0c48aa4b1704768b2b6daeb09ae860d03e4faa6f32102aa2fb1596c8549af7e942c02f4c5d2bc3cf81dabe921a2a4963289e148b6806953ae",
+  "unsignedBase64": "cHNidP8BAH0CAAAAARTRz/aYBThLSq4GQwUxYNcB7I9v25VrJmAz9GZv8V/1AAAAAAD9////AqCGAQAAAAAAFgAUERERERERERERERERERERERERERFQRgAAAAAAACIAIElP8jEzLEykThrqgtvznetmJ66p99NdCqGbYt+S1pkRAAAAAAABASvA1AEAAAAAACIAIElP8jEzLEykThrqgtvznetmJ66p99NdCqGbYt+S1pkRAQVpUiECiaLGg1YgVzeuSFRKkRe98psNFnIlnNIRhOaow8ZLtDYhAvCcwdEL+rAYtDZo8MSKpLFwR2iyttrrCa6GDQPk+qbzIQKqL7FZbIVJr36ULAL0xdK8PPgdq+khoqSWMonhSLaAaVOuAAAA",
+  "partlySignedBase64": "cHNidP8BAH0CAAAAARTRz/aYBThLSq4GQwUxYNcB7I9v25VrJmAz9GZv8V/1AAAAAAD9////AqCGAQAAAAAAFgAUERERERERERERERERERERERERERFQRgAAAAAAACIAIElP8jEzLEykThrqgtvznetmJ66p99NdCqGbYt+S1pkRAAAAAAABASvA1AEAAAAAACIAIElP8jEzLEykThrqgtvznetmJ66p99NdCqGbYt+S1pkRIgICiaLGg1YgVzeuSFRKkRe98psNFnIlnNIRhOaow8ZLtDZIMEUCIQDM1LK/ZKRfCkGql4Mq820j7jR4R0Xa3pJVmffIWo0SxQIgcqEwWysph2/ZUiT9mw2SYucZj3F/yqImMlRmks3V4A0BAQVpUiECiaLGg1YgVzeuSFRKkRe98psNFnIlnNIRhOaow8ZLtDYhAvCcwdEL+rAYtDZo8MSKpLFwR2iyttrrCa6GDQPk+qbzIQKqL7FZbIVJr36ULAL0xdK8PPgdq+khoqSWMonhSLaAaVOuAAAA"
+}
